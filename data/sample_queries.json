@@ -1,0 +1,222 @@
+[
+  {
+    "query": "What is retrieval-augmented generation?",
+    "relevant_doc_ids": ["doc_001", "doc_003"],
+    "documents": [
+      {"id": "doc_001", "text": "Retrieval-augmented generation (RAG) is a technique that combines information retrieval with text generation. A retriever first fetches relevant documents from a corpus, and then a language model generates an answer conditioned on both the query and the retrieved context."},
+      {"id": "doc_002", "text": "Convolutional neural networks are widely used in image classification tasks. They use filters to detect spatial patterns in pixel data."},
+      {"id": "doc_003", "text": "RAG pipelines typically consist of three stages: indexing documents into a vector store, retrieving the top-k most similar documents at query time, and feeding those documents into a generative model to produce a grounded response."},
+      {"id": "doc_004", "text": "The Python programming language was created by Guido van Rossum and first released in 1991. It emphasises code readability with significant use of indentation."},
+      {"id": "doc_005", "text": "Gradient descent is an optimisation algorithm used to minimise a loss function by iteratively updating model parameters in the direction of steepest descent."}
+    ]
+  },
+  {
+    "query": "How do embedding models convert text to vectors?",
+    "relevant_doc_ids": ["doc_006", "doc_008"],
+    "documents": [
+      {"id": "doc_006", "text": "Embedding models map text strings to dense floating-point vectors in a high-dimensional space. Semantically similar texts are mapped to nearby points, enabling similarity search via cosine distance or dot product."},
+      {"id": "doc_007", "text": "SQL databases store data in tables with rows and columns. Relational algebra provides the theoretical foundation for querying structured data."},
+      {"id": "doc_008", "text": "Modern text embedding models use transformer architectures to encode input tokens into contextualised representations, then pool those representations into a single fixed-length vector. Training objectives include contrastive learning on positive and negative passage pairs."},
+      {"id": "doc_009", "text": "HTTP is an application-layer protocol for transmitting hypermedia documents. The most common version in use today is HTTP/2."},
+      {"id": "doc_010", "text": "Kubernetes orchestrates containerised workloads across a cluster of machines, handling scheduling, scaling, and self-healing."}
+    ]
+  },
+  {
+    "query": "What are the benefits of cosine similarity for search?",
+    "relevant_doc_ids": ["doc_011"],
+    "documents": [
+      {"id": "doc_011", "text": "Cosine similarity measures the angle between two vectors, making it invariant to vector magnitude. This property is valuable for text search because it focuses on semantic direction rather than document length, producing more relevant results for queries of varying lengths."},
+      {"id": "doc_012", "text": "MapReduce is a programming model for processing large datasets in parallel across a distributed cluster of computers."},
+      {"id": "doc_013", "text": "The TCP/IP protocol suite provides end-to-end communication by specifying how data should be packetised, addressed, transmitted, routed, and received."},
+      {"id": "doc_014", "text": "Object-oriented programming organises code around objects that encapsulate state and behaviour, promoting modularity and reuse."},
+      {"id": "doc_015", "text": "Binary search operates on sorted arrays and achieves O(log n) time complexity by halving the search space at each step."}
+    ]
+  },
+  {
+    "query": "Explain nDCG as a ranking metric",
+    "relevant_doc_ids": ["doc_016", "doc_017"],
+    "documents": [
+      {"id": "doc_016", "text": "Normalised Discounted Cumulative Gain (nDCG) evaluates ranking quality by comparing the actual ranking to the ideal ranking. It discounts the relevance of results logarithmically by position, rewarding systems that place relevant documents higher."},
+      {"id": "doc_017", "text": "nDCG is computed by dividing the DCG of the produced ranking by the DCG of the ideal ranking. DCG sums relevance scores weighted by 1 / log2(rank + 1). A perfect ranking yields nDCG = 1.0."},
+      {"id": "doc_018", "text": "A linked list is a linear data structure where each element is a separate object pointing to the next. Insertion and deletion are O(1) at known positions."},
+      {"id": "doc_019", "text": "Docker containers package applications with their dependencies into standardised units for software development and deployment."},
+      {"id": "doc_020", "text": "The CAP theorem states that a distributed system cannot simultaneously guarantee consistency, availability, and partition tolerance."}
+    ]
+  },
+  {
+    "query": "How does OpenAI text-embedding-3-large work?",
+    "relevant_doc_ids": ["doc_021", "doc_023"],
+    "documents": [
+      {"id": "doc_021", "text": "OpenAI text-embedding-3-large produces 3072-dimensional vectors and supports Matryoshka Representation Learning, allowing developers to truncate vectors to lower dimensions while retaining most of the representational quality."},
+      {"id": "doc_022", "text": "Merge sort is a divide-and-conquer sorting algorithm that recursively splits an array, sorts each half, and merges the sorted halves. It runs in O(n log n) time."},
+      {"id": "doc_023", "text": "The text-embedding-3-large model improves on its predecessors with better multilingual support, stronger performance on retrieval benchmarks like MTEB, and native support for dimension reduction via the dimensions API parameter."},
+      {"id": "doc_024", "text": "CSS Grid Layout provides a two-dimensional grid-based layout system for designing responsive web page layouts."},
+      {"id": "doc_025", "text": "Redis is an in-memory key-value store often used as a cache, message broker, or session store."}
+    ]
+  },
+  {
+    "query": "What is Gemini Embedding 2?",
+    "relevant_doc_ids": ["doc_026"],
+    "documents": [
+      {"id": "doc_026", "text": "Gemini Embedding 2 (embedding-002) is Google's latest text embedding model that produces 768-dimensional vectors. It is accessible via the Generative Language API and is optimised for semantic similarity, classification, and clustering tasks."},
+      {"id": "doc_027", "text": "A hash table maps keys to values using a hash function that computes an index into an array of buckets. Average lookup time is O(1)."},
+      {"id": "doc_028", "text": "WebAssembly (Wasm) is a binary instruction format for a stack-based virtual machine, enabling near-native performance in web browsers."},
+      {"id": "doc_029", "text": "The Observer design pattern defines a one-to-many dependency between objects so that when one object changes state, all its dependents are notified."},
+      {"id": "doc_030", "text": "Git is a distributed version control system that tracks changes in source code during software development."}
+    ]
+  },
+  {
+    "query": "How does BGE-M3 handle multilingual text?",
+    "relevant_doc_ids": ["doc_031", "doc_032"],
+    "documents": [
+      {"id": "doc_031", "text": "BGE-M3 is a multilingual embedding model from BAAI that supports over 100 languages. It is trained on diverse multilingual corpora and produces 1024-dimensional dense vectors suitable for cross-lingual retrieval."},
+      {"id": "doc_032", "text": "BGE-M3 uses a multi-granularity approach combining dense, sparse, and multi-vector retrieval. This hybrid strategy lets it handle both short keyword queries and long-form passage retrieval effectively across languages."},
+      {"id": "doc_033", "text": "The Fibonacci sequence is defined recursively as F(n) = F(n-1) + F(n-2) with base cases F(0) = 0 and F(1) = 1."},
+      {"id": "doc_034", "text": "NGINX is a high-performance HTTP server and reverse proxy known for its stability, rich feature set, and low resource consumption."},
+      {"id": "doc_035", "text": "React is a JavaScript library for building user interfaces, particularly single-page applications, using a component-based architecture."}
+    ]
+  },
+  {
+    "query": "What is the E5-mistral-7b model for?",
+    "relevant_doc_ids": ["doc_036", "doc_037"],
+    "documents": [
+      {"id": "doc_036", "text": "E5-mistral-7b-instruct is a large embedding model based on the Mistral-7B language model. It produces 4096-dimensional vectors and is fine-tuned for text retrieval tasks using instruction-based training."},
+      {"id": "doc_037", "text": "E5-mistral achieves state-of-the-art performance on the MTEB benchmark by leveraging the strong language understanding capabilities of a 7-billion parameter decoder model adapted for embedding through contrastive learning."},
+      {"id": "doc_038", "text": "Quicksort is an in-place sorting algorithm with average-case O(n log n) performance. It partitions the array around a pivot element."},
+      {"id": "doc_039", "text": "GraphQL is a query language for APIs that allows clients to request exactly the data they need, reducing over-fetching."},
+      {"id": "doc_040", "text": "TLS (Transport Layer Security) is a cryptographic protocol that provides end-to-end security for data sent over the internet."}
+    ]
+  },
+  {
+    "query": "How does Cohere embed-v3 differ from previous versions?",
+    "relevant_doc_ids": ["doc_041"],
+    "documents": [
+      {"id": "doc_041", "text": "Cohere embed-v3 introduces input-type-aware embeddings, distinguishing between search queries and documents at encoding time. It supports 1024 dimensions, multilingual inputs, and achieves improved performance on MTEB retrieval benchmarks compared to embed-v2."},
+      {"id": "doc_042", "text": "B-trees are self-balancing tree data structures that maintain sorted data and allow searches, insertions, and deletions in O(log n) time."},
+      {"id": "doc_043", "text": "Prometheus is an open-source monitoring toolkit that collects metrics via a pull model and stores them in a time-series database."},
+      {"id": "doc_044", "text": "The Singleton design pattern ensures that a class has only one instance and provides a global point of access to it."},
+      {"id": "doc_045", "text": "JSON Web Tokens (JWT) encode claims as a JSON object and are commonly used for stateless authentication in web APIs."}
+    ]
+  },
+  {
+    "query": "What is mean reciprocal rank?",
+    "relevant_doc_ids": ["doc_046", "doc_047"],
+    "documents": [
+      {"id": "doc_046", "text": "Mean Reciprocal Rank (MRR) is an evaluation metric for ranked retrieval systems. For a single query, the reciprocal rank is 1 / r where r is the rank of the first relevant result. MRR averages this over all queries in the evaluation set."},
+      {"id": "doc_047", "text": "MRR is particularly useful when only the first relevant result matters, such as in question-answering or navigational search. An MRR of 1.0 means the correct answer is always ranked first."},
+      {"id": "doc_048", "text": "Dijkstra's algorithm finds the shortest path from a source node to all other nodes in a weighted graph with non-negative edge weights."},
+      {"id": "doc_049", "text": "OAuth 2.0 is an authorisation framework that enables third-party applications to obtain limited access to a web service."},
+      {"id": "doc_050", "text": "PostgreSQL is an advanced open-source relational database known for its extensibility, standards compliance, and support for JSON data types."}
+    ]
+  },
+  {
+    "query": "What is recall@k in information retrieval?",
+    "relevant_doc_ids": ["doc_051"],
+    "documents": [
+      {"id": "doc_051", "text": "Recall at k (Recall@k) measures the proportion of relevant documents that appear in the top-k results returned by a retrieval system. A Recall@10 of 0.8 means 80% of all relevant documents are found in the first 10 results."},
+      {"id": "doc_052", "text": "A stack is a last-in-first-out (LIFO) data structure that supports push and pop operations, each in O(1) time."},
+      {"id": "doc_053", "text": "Terraform is an infrastructure-as-code tool that allows you to define and provision cloud infrastructure using a declarative configuration language."},
+      {"id": "doc_054", "text": "The Strategy design pattern defines a family of algorithms, encapsulates each one, and makes them interchangeable at runtime."},
+      {"id": "doc_055", "text": "gRPC is a high-performance RPC framework that uses Protocol Buffers for serialisation and HTTP/2 for transport."}
+    ]
+  },
+  {
+    "query": "How to evaluate embedding model quality for RAG?",
+    "relevant_doc_ids": ["doc_056", "doc_058"],
+    "documents": [
+      {"id": "doc_056", "text": "Evaluating embedding models for RAG requires measuring retrieval accuracy metrics like nDCG@10, MRR, and Recall@k against a ground-truth dataset of query-document relevance judgements. Higher retrieval quality directly translates to better generation quality."},
+      {"id": "doc_057", "text": "A queue is a first-in-first-out (FIFO) data structure supporting enqueue and dequeue operations. Priority queues additionally allow retrieval of the highest-priority element."},
+      {"id": "doc_058", "text": "Beyond accuracy, practical RAG evaluation should also measure latency, throughput, cost per million tokens, and vector dimensionality. Lower-dimensional models are cheaper to index but may sacrifice retrieval precision."},
+      {"id": "doc_059", "text": "Ansible is an open-source automation tool for configuration management, application deployment, and task automation."},
+      {"id": "doc_060", "text": "The Decorator design pattern attaches additional responsibilities to an object dynamically, providing a flexible alternative to subclassing."}
+    ]
+  },
+  {
+    "query": "What is vector dimensionality and why does it matter?",
+    "relevant_doc_ids": ["doc_061", "doc_062"],
+    "documents": [
+      {"id": "doc_061", "text": "Vector dimensionality refers to the number of floating-point values in an embedding vector. Higher dimensions can capture more nuance but require more storage and slower similarity computation. Common dimensions range from 384 to 4096."},
+      {"id": "doc_062", "text": "Choosing the right dimensionality involves a trade-off: higher dimensions generally improve retrieval accuracy but increase memory usage and index size linearly. Some models like OpenAI text-embedding-3 support Matryoshka representations that allow dimension truncation."},
+      {"id": "doc_063", "text": "A trie (prefix tree) is a tree-based data structure used for efficient retrieval of keys in a dataset of strings. Lookup time is O(m) where m is the key length."},
+      {"id": "doc_064", "text": "Apache Kafka is a distributed event streaming platform capable of handling trillions of events per day."},
+      {"id": "doc_065", "text": "The Factory Method design pattern defines an interface for creating an object but lets subclasses decide which class to instantiate."}
+    ]
+  },
+  {
+    "query": "How to reduce embedding API costs?",
+    "relevant_doc_ids": ["doc_066", "doc_067"],
+    "documents": [
+      {"id": "doc_066", "text": "Reducing embedding API costs involves batching inputs to maximise tokens per request, caching embeddings for repeated or slowly-changing content, and choosing cost-effective models. Local open-source models like BGE-M3 eliminate per-token costs entirely."},
+      {"id": "doc_067", "text": "Dimension reduction techniques such as Matryoshka representations or PCA can shrink stored vectors without re-embedding, cutting storage costs. Additionally, quantising vectors to int8 or binary reduces memory use by 4-32x."},
+      {"id": "doc_068", "text": "A bloom filter is a space-efficient probabilistic data structure used to test whether an element is a member of a set, with a configurable false-positive rate."},
+      {"id": "doc_069", "text": "Elasticsearch is a distributed search and analytics engine built on Apache Lucene, commonly used for log analytics and full-text search."},
+      {"id": "doc_070", "text": "The Adapter design pattern converts the interface of a class into another interface that clients expect, allowing incompatible classes to work together."}
+    ]
+  },
+  {
+    "query": "What is contrastive learning for embeddings?",
+    "relevant_doc_ids": ["doc_071", "doc_072"],
+    "documents": [
+      {"id": "doc_071", "text": "Contrastive learning trains embedding models by pulling together representations of semantically similar pairs (positives) while pushing apart dissimilar pairs (negatives). The InfoNCE loss is the most commonly used objective for this purpose."},
+      {"id": "doc_072", "text": "Hard-negative mining improves contrastive learning by selecting negative examples that are close to the query in embedding space but not actually relevant. This forces the model to learn finer-grained distinctions between relevant and irrelevant content."},
+      {"id": "doc_073", "text": "A skip list is a probabilistic data structure that allows O(log n) average-case search, insertion, and deletion by maintaining multiple levels of linked lists."},
+      {"id": "doc_074", "text": "RabbitMQ is a message broker that implements the Advanced Message Queuing Protocol (AMQP) for reliable asynchronous communication between services."},
+      {"id": "doc_075", "text": "The Command design pattern encapsulates a request as an object, thereby allowing parameterisation of clients with different requests and support for undoable operations."}
+    ]
+  },
+  {
+    "query": "What is the MTEB benchmark?",
+    "relevant_doc_ids": ["doc_076", "doc_077"],
+    "documents": [
+      {"id": "doc_076", "text": "The Massive Text Embedding Benchmark (MTEB) is a comprehensive evaluation suite covering 8 embedding tasks: classification, clustering, pair classification, reranking, retrieval, STS, summarisation, and bitext mining across 58 datasets and 112 languages."},
+      {"id": "doc_077", "text": "MTEB provides a standardised leaderboard for comparing embedding models. Top-performing models on MTEB include E5-mistral-7b, GTE-Qwen, and Cohere embed-v3, each excelling on different task subsets."},
+      {"id": "doc_078", "text": "A red-black tree is a self-balancing binary search tree where each node has an extra bit for colour, used to ensure the tree remains approximately balanced."},
+      {"id": "doc_079", "text": "Consul is a service mesh solution providing service discovery, configuration, and segmentation functionality."},
+      {"id": "doc_080", "text": "The Mediator design pattern defines an object that encapsulates how a set of objects interact, promoting loose coupling."}
+    ]
+  },
+  {
+    "query": "What are hybrid search approaches combining dense and sparse retrieval?",
+    "relevant_doc_ids": ["doc_081", "doc_082"],
+    "documents": [
+      {"id": "doc_081", "text": "Hybrid search combines dense vector retrieval (embedding similarity) with sparse retrieval (BM25 keyword matching) to leverage the strengths of both approaches. Dense retrieval captures semantic meaning while sparse retrieval handles exact keyword matches."},
+      {"id": "doc_082", "text": "Reciprocal rank fusion (RRF) is a popular method for combining dense and sparse search results. It assigns a score to each document based on its rank in each result list and merges them into a single ranking without requiring score calibration."},
+      {"id": "doc_083", "text": "A heap is a specialised tree-based data structure that satisfies the heap property. In a max-heap, the parent node is always greater than or equal to its children."},
+      {"id": "doc_084", "text": "Vault by HashiCorp manages secrets and protects sensitive data with identity-based access, encryption, and fine-grained authorisation."},
+      {"id": "doc_085", "text": "The Chain of Responsibility pattern passes a request along a chain of handlers, where each handler decides whether to process or forward the request."}
+    ]
+  },
+  {
+    "query": "How to benchmark embedding latency and throughput?",
+    "relevant_doc_ids": ["doc_086", "doc_088"],
+    "documents": [
+      {"id": "doc_086", "text": "Benchmarking embedding latency requires measuring wall-clock time for individual API calls or local inference batches. Report p50 (median) and p95 percentiles to capture both typical and tail-end performance."},
+      {"id": "doc_087", "text": "An AVL tree is a self-balancing binary search tree where the heights of the two child subtrees of any node differ by at most one."},
+      {"id": "doc_088", "text": "Throughput is measured as documents embedded per second. To maximise throughput, batch texts up to the provider's maximum batch size, use async I/O for API models, and leverage GPU parallelism for local models."},
+      {"id": "doc_089", "text": "Istio is a service mesh that provides traffic management, security, and observability for microservices architectures."},
+      {"id": "doc_090", "text": "The Proxy design pattern provides a surrogate or placeholder for another object to control access to it."}
+    ]
+  },
+  {
+    "query": "What is Matryoshka representation learning?",
+    "relevant_doc_ids": ["doc_091", "doc_092"],
+    "documents": [
+      {"id": "doc_091", "text": "Matryoshka Representation Learning (MRL) trains embedding models so that truncating the vector to any prefix of the original dimensions still yields a useful representation. This allows flexible storage-accuracy trade-offs at deployment time."},
+      {"id": "doc_092", "text": "MRL is implemented by adding auxiliary loss terms during training that penalise poor representation quality at multiple truncation points. OpenAI text-embedding-3-large and several open-source models support MRL natively."},
+      {"id": "doc_093", "text": "A disjoint-set (union-find) data structure tracks a set of elements partitioned into disjoint subsets and supports near-O(1) union and find operations."},
+      {"id": "doc_094", "text": "Traefik is a modern reverse proxy and load balancer that integrates with container orchestrators like Docker and Kubernetes."},
+      {"id": "doc_095", "text": "The Flyweight design pattern uses sharing to support large numbers of fine-grained objects efficiently by externalising shared state."}
+    ]
+  },
+  {
+    "query": "How to choose an embedding model for production RAG?",
+    "relevant_doc_ids": ["doc_096", "doc_097"],
+    "documents": [
+      {"id": "doc_096", "text": "Choosing an embedding model for production RAG requires balancing retrieval accuracy (nDCG, MRR), latency, cost, and operational complexity. API models offer simplicity but introduce vendor lock-in; local models eliminate per-token costs but require GPU infrastructure."},
+      {"id": "doc_097", "text": "Start by benchmarking on a representative sample of your actual queries and documents. Evaluate nDCG@10, p95 latency, and cost at your expected scale. Consider multilingual requirements, maximum input length, and whether dimension reduction is needed for your vector database."},
+      {"id": "doc_098", "text": "A segment tree is a data structure for efficient range queries and point updates on an array, operating in O(log n) time for both."},
+      {"id": "doc_099", "text": "Envoy is a high-performance edge and service proxy designed for cloud-native applications, providing load balancing, observability, and security."},
+      {"id": "doc_100", "text": "The Builder design pattern separates the construction of a complex object from its representation, allowing the same construction process to create different representations."}
+    ]
+  }
+]
